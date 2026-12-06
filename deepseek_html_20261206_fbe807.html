@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профессия моего будущего, бизнес и предпринимательство</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; }
+    .page-section { display: none; animation: fadeIn 0.35s ease-out forwards; }
+    .page-section.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .img-card { position: relative; overflow: hidden; background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between py-3 lg:h-20 gap-3">
+        <div class="flex items-center justify-between">
+          <button data-page="page1" class="flex items-center gap-3 text-left focus:outline-none group">
+            <div class="w-10 h-10 rounded-xl bg-indigo-700 text-white flex items-center justify-center shadow-md group-hover:bg-indigo-800 transition">
+              <i class="fa-solid fa-graduation-cap text-lg"></i>
+            </div>
+            <div>
+              <span class="block font-bold text-slate-900 text-base sm:text-lg leading-tight">Future &amp; Business</span>
+              <span class="block text-xs text-slate-500 font-medium">Профессия • Стартапы • Институт бизнеса БГУ</span>
+            </div>
+          </button>
+        </div>
+        <nav aria-label="Навигация по страницам" class="flex flex-wrap gap-2">
+          <button id="nav-page1" data-page="page1"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 bg-indigo-700 text-white shadow-sm">
+            <i class="fa-solid fa-compass mr-1.5"></i>1. Профессия будущего
+          </button>
+          <button id="nav-page2" data-page="page2"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 bg-slate-100 text-slate-700 hover:bg-slate-200">
+            <i class="fa-solid fa-chart-line mr-1.5"></i>2. Бизнес и стартапы
+          </button>
+          <button id="nav-page3" data-page="page3"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 bg-slate-100 text-slate-700 hover:bg-slate-200">
+            <i class="fa-solid fa-building-columns mr-1.5"></i>3. Институт бизнеса БГУ
+          </button>
+          <button id="nav-page4" data-page="page4"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 bg-slate-100 text-slate-700 hover:bg-slate-200">
+            <i class="fa-solid fa-route mr-1.5"></i>4. План и контакты
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!-- СТРАНИЦА 1 -->
+    <section id="page1" class="page-section active space-y-10">
+      <div class="relative overflow-hidden rounded-3xl bg-slate-900 text-white shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 p-8 sm:p-11 lg:p-12 space-y-5 flex flex-col justify-center">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs font-semibold uppercase tracking-wider w-fit">
+              <i class="fa-solid fa-sparkles"></i> Страница 1 из 4 • Вектор карьеры
+            </span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              Профессия моего будущего: управление продуктами, аналитика и бизнес
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+              Экономика XXI века требует специалистов нового типа — тех, кто одинаково уверенно чувствует себя в цифровых технологиях, анализе данных и управлении людьми. Моя цель — освоить профессию на стыке бизнес-администрирования, продуктового менеджмента и предпринимательства, чтобы создавать востребованные сервисы и развивать сильные компании.
+            </p>
+            <div class="pt-2 flex flex-wrap gap-3">
+              <button data-page="page2"
+                class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg">
+                Как устроен бизнес <i class="fa-solid fa-arrow-right ml-2"></i>
+              </button>
+              <button data-page="page3"
+                class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition shadow-lg">
+                Где этому учат: ИБ БГУ <i class="fa-solid fa-building-columns ml-2"></i>
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-5 img-card min-h-[280px] lg:min-h-full">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+                 alt="Команда молодых специалистов и аналитиков работает над бизнес-стратегией"
+                 data-fallback="Стратегия и команда будущего"
+                 class="w-full h-full object-cover opacity-90">
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-sm space-y-6">
+        <div class="max-w-4xl space-y-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Тренды рынка труда 2026–2035</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">
+            Почему профессии на стыке технологий и управления выходят на первый план
+          </h2>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Автоматизация и искусственный интеллект постепенно берут на себя рутинные операции: базовый учёт, шаблонные расчёты, первичный поиск информации. Однако машины не способны заменить стратегическое видение, эмпатию к пользователю, умение договариваться в условиях неопределённости и нести ответственность за коммерческий результат.
+          </p>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Именно поэтому самыми высокооплачиваемыми и перспективными становятся <strong>T-shaped специалисты</strong> — профессионалы, обладающие глубокой экспертизой в одной ключевой области (например, в финансах, бизнес-анализе или цифровом маркетинге) и широким кругозором в смежных дисциплинах: управлении проектами, праве, психологии потребителей и IT-инструментах.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 flex flex-col">
+            <div class="img-card h-52">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                   alt="Аналитика данных и финансовые графики на экране"
+                   data-fallback="Бизнес-аналитика и данные"
+                   class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 space-y-2">
+              <h3 class="text-lg font-bold text-slate-900">Бизнес-аналитик и продакт-менеджер</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Специалист, который выступает связующим звеном между рынком, клиентами и командой разработки. Он исследует потребности аудитории, рассчитывает экономику продукта и превращает идеи в работающие цифровые и сервисные решения.
+              </p>
+            </div>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 flex flex-col">
+            <div class="img-card h-52">
+              <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80"
+                   alt="Деловые переговоры и запуск стартапа"
+                   data-fallback="Предпринимательство и лидерство"
+                   class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 space-y-2">
+              <h3 class="text-lg font-bold text-slate-900">Технологический предприниматель</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Человек, способный увидеть неэффективность в привычной отрасли, собрать команду единомышленников, привлечь инвестиции и построить масштабируемую бизнес-модель с нуля.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Матрица компетенций специалиста будущего</h2>
+          <p class="text-slate-600 mt-1">Сочетание твёрдых профессиональных навыков (Hard Skills) и гибких управленческих качеств (Soft Skills)</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-lightbulb text-xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">Продуктовое мышление</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Умение ставить себя на место клиента, находить корневую проблему, формулировать ценностное предложение и проверять гипотезы через быстрые эксперименты до крупных вложений бюджета.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-indigo-700 uppercase tracking-wide">
+              CustDev • JTBD • Ценность
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-microchip text-xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">Финансовая и цифровая грамотность</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Владение финансовым моделированием, понимание баланса, денежных потоков и юнит-экономики, а также умение применять BI-инструменты и нейросети для повышения эффективности бизнеса.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-700 uppercase tracking-wide">
+              Data-Driven • Финансы • ИИ
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-users-gear text-xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">Лидерство и переговоры</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Способность выстраивать прозрачную коммуникацию в команде, разрешать конфликты, презентовать проект инвесторам на русском и английском языках и управлять изменениями.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-amber-700 uppercase tracking-wide">
+              Управление • Питчинг • Команда
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 2 -->
+    <section id="page2" class="page-section space-y-10">
+      <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 p-8 sm:p-10 space-y-4 flex flex-col justify-center">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold uppercase tracking-wider w-fit">
+              Страница 2 из 4 • Экономика и практика
+            </span>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+              Бизнес и предпринимательство: от идеи до устойчивой прибыли
+            </h1>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Предпринимательство — это не просто желание работать на себя, а системная деятельность по созданию новой ценности, сопряжённая с принятием управленческих решений и финансовым риском. Успешный бизнес всегда опирается на понятную бизнес-модель, просчитанную экономику и дисциплину исполнения.
+            </p>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              В современном мире стартапы проходят путь от гипотезы до масштабирования по методологии <strong>бережливого стартапа (Lean Startup)</strong>: сначала проверяется реальный спрос, затем создаётся минимальный продукт, и только после подтверждения окупаемости привлекаются ресурсы на рост.
+            </p>
+          </div>
+          <div class="lg:col-span-5 img-card min-h-[260px]">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+                 alt="Рабочий стол предпринимателя с финансовыми отчетами и ноутбуком"
+                 data-fallback="Экономика и управление проектом"
+                 class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900">Жизненный цикл запуска бизнес-проекта</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">Последовательность шагов, снижающая вероятность потери времени и стартового капитала</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-700 text-white font-bold text-sm">01</span>
+            <h3 class="text-lg font-bold text-slate-900">Поиск ниши и CustDev</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Проведение интервью с целевой аудиторией, выявление нерешённых проблем, оценка объёма рынка (TAM, SAM, SOM) и анализ слабых мест конкурентов.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-700 text-white font-bold text-sm">02</span>
+            <h3 class="text-lg font-bold text-slate-900">Прототип и MVP</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Создание минимально жизнеспособного продукта с одной главной функцией, чтобы протестировать готовность клиентов платить реальные деньги.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-700 text-white font-bold text-sm">03</span>
+            <h3 class="text-lg font-bold text-slate-900">Юнит-экономика</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Расчёт маржинальности одной сделки, стоимости привлечения клиента (CAC) и пожизненной ценности клиента (LTV). Главное правило: LTV должен превышать CAC минимум в 3 раза.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-700 text-white font-bold text-sm">04</span>
+            <h3 class="text-lg font-bold text-slate-900">Масштабирование</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Выстраивание регламентов, делегирование операционных задач команде, подключение новых каналов маркетинга и выход на новые рынки.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-7 sm:p-9 border border-slate-200 shadow-sm space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Как бизнес зарабатывает</span>
+            <h2 class="text-2xl font-bold text-slate-900 mt-1">Основные модели монетизации в современном бизнесе</h2>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <div class="font-bold text-slate-900 flex items-center gap-2">
+              <i class="fa-solid fa-repeat text-indigo-700"></i> Подписка (SaaS / Рекуррент)
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Клиент регулярно оплачивает доступ к сервису, контенту или услуге (ежемесячно или ежегодно). Обеспечивает бизнесу предсказуемую выручку.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <div class="font-bold text-slate-900 flex items-center gap-2">
+              <i class="fa-solid fa-handshake text-emerald-700"></i> Комиссионная (Маркетплейсы)
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Платформа соединяет продавца и покупателя, удерживая процент от каждой успешной транзакции без необходимости владеть собственными складами.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <div class="font-bold text-slate-900 flex items-center gap-2">
+              <i class="fa-solid fa-layer-group text-amber-600"></i> Freemium и B2B-лицензии
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Базовый функционал предоставляется бесплатно для быстрого охвата аудитории, а расширенные корпоративные возможности продаются компаниям.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Калькулятор точки безубыточности</h2>
+              <p class="text-sm text-slate-500 mt-1">Рассчитайте минимальный объём продаж, при котором проект выходит в ноль</p>
+            </div>
+            <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center">
+              <i class="fa-solid fa-calculator text-lg"></i>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label for="fixedCosts" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Постоянные расходы (₽)</label>
+              <input type="number" id="fixedCosts" value="180000" min="0" step="5000"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <span class="text-xs text-slate-400 mt-1 block">Аренда, оклады, ПО</span>
+            </div>
+            <div>
+              <label for="unitPrice" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Цена продукта (₽)</label>
+              <input type="number" id="unitPrice" value="6000" min="1" step="500"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <span class="text-xs text-slate-400 mt-1 block">Средний чек клиента</span>
+            </div>
+            <div>
+              <label for="variableCost" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Переменные затраты (₽)</label>
+              <input type="number" id="variableCost" value="2400" min="0" step="200"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <span class="text-xs text-slate-400 mt-1 block">Себестоимость + маркетинг</span>
+            </div>
+          </div>
+          <div id="calcResultBox" class="p-5 rounded-2xl bg-slate-900 text-white grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <span class="text-xs text-slate-400 uppercase block">Маржа с 1 продажи</span>
+              <span id="unitMarginOut" class="text-2xl font-extrabold text-emerald-400 mt-1 block">3 600 ₽</span>
+            </div>
+            <div>
+              <span class="text-xs text-slate-400 uppercase block">Точка безубыточности</span>
+              <span id="breakEvenUnitsOut" class="text-2xl font-extrabold text-indigo-400 mt-1 block">50 прод.</span>
+            </div>
+            <div>
+              <span class="text-xs text-slate-400 uppercase block">Порог выручки</span>
+              <span id="breakEvenRevenueOut" class="text-2xl font-extrabold text-white mt-1 block">300 000 ₽</span>
+            </div>
+          </div>
+          <p id="calcWarning" class="hidden text-sm font-medium text-rose-600 bg-rose-50 px-4 py-2.5 rounded-xl">
+            Внимание: цена должна превышать переменные затраты на единицу товара, иначе каждая продажа приносит убыток.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between space-y-5">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2">Управление рисками</h2>
+            <p class="text-sm text-slate-500 mb-5">Как профессиональное образование помогает избежать типовых ошибок</p>
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                  <i class="fa-solid fa-triangle-exclamation text-amber-500"></i> Продукт без спроса
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                  <b>Защита:</b> предварительные продажи и тестирование лендинга до запуска производства.
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                  <i class="fa-solid fa-wallet text-rose-500"></i> Кассовый разрыв
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                  <b>Защита:</b> разделение прибыли и денежного потока (Cash Flow), финансовая подушка на 3 месяца.
+                </p>
+              </div>
+            </div>
+          </div>
+          <button data-page="page3" class="w-full py-3 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white font-semibold text-sm transition">
+            Узнать об обучении в Институте бизнеса БГУ <i class="fa-solid fa-arrow-right ml-1.5"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 3 -->
+    <section id="page3" class="page-section space-y-10">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-indigo-900 to-slate-900 text-white shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 p-8 sm:p-11 lg:p-12 space-y-5 flex flex-col justify-center">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-400/20 border border-amber-400/30 text-amber-300 text-xs font-semibold uppercase tracking-wider w-fit">
+              <i class="fa-solid fa-building-columns"></i> Страница 3 из 4 • Высшее бизнес-образование
+            </span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              Институт бизнеса БГУ — фундамент для будущих лидеров
+            </h1>
+            <p class="text-base sm:text-lg text-indigo-100 leading-relaxed">
+              Институт бизнеса Белорусского государственного университета (ИБ БГУ) — ведущая бизнес-школа и структурное подразделение главного вуза страны, где классическая академическая база сочетается с современными технологиями менеджмента, аналитики и предпринимательства.
+            </p>
+            <div class="grid grid-cols-3 gap-4 pt-2 max-w-lg">
+              <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-3.5 border border-white/15">
+                <div class="text-2xl font-extrabold text-amber-400">1996</div>
+                <div class="text-xs text-indigo-100 mt-0.5">Год основания школы бизнеса</div>
+              </div>
+              <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-3.5 border border-white/15">
+                <div class="text-2xl font-extrabold text-amber-400">БГУ</div>
+                <div class="text-xs text-indigo-100 mt-0.5">Диплом ведущего вуза Беларуси</div>
+              </div>
+              <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-3.5 border border-white/15">
+                <div class="text-2xl font-extrabold text-amber-400">100%</div>
+                <div class="text-xs text-indigo-100 mt-0.5">Фокус на практику и кейсы</div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 img-card min-h-[280px]">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
+                 alt="Студенты бизнес-школы работают над командным проектом в аудитории"
+                 data-fallback="Студенческая и бизнес-среда ИБ БГУ"
+                 class="w-full h-full object-cover opacity-90">
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-sm space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Почему я выбираю ИБ БГУ</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">
+              Образовательная среда, где теорию сразу проверяют в реальных проектах
+            </h2>
+            <p class="text-slate-600 leading-relaxed">
+              Главная особенность Института бизнеса БГУ заключается в том, что здесь готовят не просто узких исполнителей, а системных управленцев и предпринимателей. Учебные программы построены по стандартам ведущих международных бизнес-школ: студенты с первых курсов решают реальные бизнес-кейсы белорусских и международных компаний, защищают собственные стартап-проекты и учатся работать в кросс-функциональных командах.
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+              Помимо штатных профессоров и доцентов БГУ, занятия проводят <strong>преподаватели-практики</strong>: действующие директора компаний, финансовые аналитики, руководители IT-продуктов, маркетологи и логисты. Это позволяет студентам перенимать актуальный опыт рынка и формировать сеть полезных деловых контактов (нетворкинг) ещё во время учёбы.
+            </p>
+          </div>
+          <div class="lg:col-span-5 space-y-4">
+            <div class="img-card rounded-2xl h-56 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80"
+                   alt="Защита бизнес-проекта и презентация стратегии"
+                   data-fallback="Защита бизнес-проектов и кейс-чемпионаты"
+                   class="w-full h-full object-cover">
+            </div>
+            <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-100 text-sm text-indigo-950">
+              <i class="fa-solid fa-quote-left text-indigo-600 mr-2"></i>
+              <strong>Ключевой принцип обучения:</strong> от понимания макроэкономики и права до умения собрать финансовую модель в Excel и вывести новый продукт на рынок.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Ключевые специальности Института бизнеса БГУ</h2>
+          <p class="text-slate-600 mt-1">Направления, которые формируют компетенции современного предпринимателя и руководителя</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center">
+              <i class="fa-solid fa-briefcase text-lg"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Бизнес-администрирование</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Комплексная подготовка руководителей и основателей компаний: стратегический менеджмент, бизнес-планирование, управление персоналом, корпоративные финансы и правовое сопровождение бизнеса.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+              <i class="fa-solid fa-database text-lg"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Управление информационными ресурсами</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Специальность на стыке IT и менеджмента: бизнес-анализ, проектирование информационных систем, работа с большими данными, цифровая трансформация предприятий и управление IT-проектами.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+              <i class="fa-solid fa-bullhorn text-lg"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Маркетинг</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Изучение поведения потребителей, бренд-менеджмент, интернет-маркетинг, продуктовая аналитика, построение воронок продаж и вывод новых товаров на внутренний и внешний рынки.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center">
+              <i class="fa-solid fa-truck-fast text-lg"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Логистика</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Управление цепями поставок, закупочная и складская логистика, оптимизация транспортных потоков и издержек — критически важная компетенция для любого товарного бизнеса и e-commerce.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center">
+              <i class="fa-solid fa-coins text-lg"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Финансы и кредит</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Инвестиционный анализ, оценка стоимости бизнеса, управление капиталом, налоговое планирование, банковское дело и контроль финансовой устойчивости организации.
+            </p>
+          </div>
+          <div class="bg-indigo-900 text-white rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Международный вектор</span>
+              <h3 class="text-lg font-bold">Деловой английский и стажировки</h3>
+              <p class="text-sm text-indigo-100 leading-relaxed">
+                Углублённая языковая подготовка (Business English), программы академической мобильности и производственная практика в крупных компаниях и банках.
+              </p>
+            </div>
+            <button data-page="page4" class="w-full py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm transition">
+              Посмотреть план поступления и развития →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 4 -->
+    <section id="page4" class="page-section space-y-10">
+      <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-8 p-8 sm:p-10 space-y-4 flex flex-col justify-center">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold uppercase tracking-wider w-fit">
+              Страница 4 из 4 • Дорожная карта и связь
+            </span>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+              Мой пошаговый план развития и обратная связь
+            </h1>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Большая цель складывается из последовательных ежедневных действий. Ниже представлен мой маршрут от подготовки к поступлению в Институт бизнеса БГУ до запуска собственного коммерческого или технологического проекта. Вы можете интерактивно отмечать выполненные этапы.
+            </p>
+          </div>
+          <div class="lg:col-span-4 img-card min-h-[220px]">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80"
+                 alt="Планирование целей и дорожная карта развития"
+                 data-fallback="Дорожная карта карьеры"
+                 class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Дорожная карта будущего предпринимателя</h2>
+              <p class="text-sm text-slate-500">Отмечайте пункты, чтобы увидеть прогресс подготовки</p>
+            </div>
+            <span id="progressBadge" class="px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs">
+              Выполнено: 2 из 6
+            </span>
+          </div>
+
+          <div class="space-y-2.5">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-indigo-700">Этап 1: Подготовка и поступление в Институт бизнеса БГУ</h3>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="checkbox" checked class="roadmap-cb mt-1 w-4 h-4 text-indigo-600 rounded border-slate-300 focus:ring-indigo-500">
+              <span class="text-sm text-slate-800">Углублённо изучить математику, иностранный язык и обществоведение для успешного поступления на выбранную специальность ИБ БГУ.</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="checkbox" checked class="roadmap-cb mt-1 w-4 h-4 text-indigo-600 rounded border-slate-300 focus:ring-indigo-500">
+              <span class="text-sm text-slate-800">Освоить базовые цифровые инструменты: электронные таблицы, презентации, основы финансовой грамотности и ИИ-ассистентов.</span>
+            </label>
+          </div>
+          <div class="space-y-2.5">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-indigo-700">Этап 2: Университетская практика и первые проекты</h3>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="checkbox" class="roadmap-cb mt-1 w-4 h-4 text-indigo-600 rounded border-slate-300 focus:ring-indigo-500">
+              <span class="text-sm text-slate-800">Участвовать в студенческих кейс-чемпионатах, бизнес-инкубаторах и научных конференциях БГУ.</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="checkbox" class="roadmap-cb mt-1 w-4 h-4 text-indigo-600 rounded border-slate-300 focus:ring-indigo-500">
+              <span class="text-sm text-slate-800">Пройти стажировку в IT- или консалтинговой компании в роли младшего бизнес-аналитика или маркетолога.</span>
+            </label>
+          </div>
+          <div class="space-y-2.5">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-indigo-700">Этап 3: Запуск и масштабирование собственного дела</h3>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="checkbox" class="roadmap-cb mt-1 w-4 h-4 text-indigo-600 rounded border-slate-300 focus:ring-indigo-500">
+              <span class="text-sm text-slate-800">Собрать команду из однокурсников, разработать бизнес-план и запустить первый MVP с положительной юнит-экономикой.</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="checkbox" class="roadmap-cb mt-1 w-4 h-4 text-indigo-600 rounded border-slate-300 focus:ring-indigo-500">
+              <span class="text-sm text-slate-800">Вывести проект на устойчивую прибыль и масштабировать его на новые рынки.</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2">Связаться и обсудить проект</h2>
+            <p class="text-sm text-slate-500 mb-6">Есть идея стартапа, вопрос об Институте бизнеса БГУ или отзыв о сайте? Напишите сообщение:</p>
+            <form id="contactForm" class="space-y-4">
+              <div>
+                <label for="userName" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Ваше имя</label>
+                <input type="text" id="userName" required placeholder="Например, Дмитрий"
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              </div>
+              <div>
+                <label for="userContact" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Email или Telegram</label>
+                <input type="text" id="userContact" required placeholder="name@example.com или @username"
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              </div>
+              <div>
+                <label for="topicSelect" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Тема сообщения</label>
+                <select id="topicSelect"
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  <option value="Обучение в Институте бизнеса БГУ">Обучение в Институте бизнеса БГУ</option>
+                  <option value="Совместный стартап или бизнес-идея">Совместный стартап или бизнес-идея</option>
+                  <option value="Профессии будущего и аналитика">Профессии будущего и аналитика</option>
+                  <option value="Отзыв о сайте">Отзыв о сайте</option>
+                </select>
+              </div>
+              <div>
+                <label for="userMessage" class="block text-xs font-semibold text-slate-700 uppercase mb-1.5">Сообщение</label>
+                <textarea id="userMessage" rows="3" required placeholder="Напишите ваш вопрос или предложение..."
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+              </div>
+              <button type="submit"
+                class="w-full py-3 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white font-semibold text-sm transition shadow-md">
+                <i class="fa-solid fa-paper-plane mr-2"></i>Отправить сообщение
+              </button>
+            </form>
+            <div id="formSuccessBox" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-1">
+              <div class="font-bold text-sm flex items-center gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-600"></i> Сообщение успешно отправлено!
+              </div>
+              <p id="formSuccessText" class="text-xs text-emerald-800 leading-relaxed"></p>
+            </div>
+          </div>
+          <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-500 flex items-center justify-between">
+            <span>Официальный портал ИБ БГУ:</span>
+            <a href="https://sbmt.bsu.by" target="_blank" rel="noopener noreferrer" class="font-bold text-indigo-700 hover:underline">
+              sbmt.bsu.by <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <div>© 2026 «Профессия моего будущего, бизнес и предпринимательство • Институт бизнеса БГУ»</div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button data-page="page1" class="hover:text-indigo-700 transition">Профессия</button>
+        <span>•</span>
+        <button data-page="page2" class="hover:text-indigo-700 transition">Бизнес</button>
+        <span>•</span>
+        <button data-page="page3" class="hover:text-indigo-700 transition">ИБ БГУ</button>
+        <span>•</span>
+        <button data-page="page4" class="hover:text-indigo-700 transition">План</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleImageFallback(imgElement, labelText) {
+      imgElement.onerror = null;
+      const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">' +
+        '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+        '<stop offset="0%" stop-color="#1e1b4b"/><stop offset="100%" stop-color="#3730a3"/>' +
+        '</linearGradient></defs>' +
+        '<rect width="800" height="500" fill="url(#g)"/>' +
+        '<circle cx="680" cy="110" r="140" fill="#f59e0b" fill-opacity="0.15"/>' +
+        '<circle cx="130" cy="410" r="170" fill="#6366f1" fill-opacity="0.2"/>' +
+        '<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#f8fafc" ' +
+        'font-family="Inter, sans-serif" font-size="26" font-weight="700">' + labelText + '</text>' +
+        '</svg>';
+      imgElement.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function switchPage(pageId) {
+      const sections = document.querySelectorAll('.page-section');
+      sections.forEach(function(sec) { sec.classList.remove('active'); });
+      const target = document.getElementById(pageId);
+      if (target) target.classList.add('active');
+
+      const navButtons = document.querySelectorAll('.nav-btn');
+      navButtons.forEach(function(btn) {
+        btn.classList.remove('bg-indigo-700', 'text-white', 'shadow-sm');
+        btn.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+      });
+      const activeBtn = document.getElementById('nav-' + pageId);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+        activeBtn.classList.add('bg-indigo-700', 'text-white', 'shadow-sm');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function calculateBreakEven() {
+      const fixedEl = document.getElementById('fixedCosts');
+      const priceEl = document.getElementById('unitPrice');
+      const varEl = document.getElementById('variableCost');
+      if (!fixedEl || !priceEl || !varEl) return;
+      const fixed = parseFloat(fixedEl.value) || 0;
+      const price = parseFloat(priceEl.value) || 0;
+      const variable = parseFloat(varEl.value) || 0;
+      const margin = price - variable;
+      const warningEl = document.getElementById('calcWarning');
+      if (margin <= 0) {
+        warningEl.classList.remove('hidden');
+        document.getElementById('unitMarginOut').textContent = margin.toLocaleString('ru-RU') + ' ₽';
+        document.getElementById('breakEvenUnitsOut').textContent = '—';
+        document.getElementById('breakEvenRevenueOut').textContent = '—';
+        return;
+      }
+      warningEl.classList.add('hidden');
+      const breakEvenUnits = Math.ceil(fixed / margin);
+      const breakEvenRevenue = breakEvenUnits * price;
+      document.getElementById('unitMarginOut').textContent = margin.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('breakEvenUnitsOut').textContent = breakEvenUnits.toLocaleString('ru-RU') + ' прод.';
+      document.getElementById('breakEvenRevenueOut').textContent = breakEvenRevenue.toLocaleString('ru-RU') + ' ₽';
+    }
+
+    function updateRoadmapProgress() {
+      const checkboxes = document.querySelectorAll('.roadmap-cb');
+      const checkedCount = Array.from(checkboxes).filter(function(cb) { return cb.checked; }).length;
+      const badge = document.getElementById('progressBadge');
+      if (badge) badge.textContent = 'Выполнено: ' + checkedCount + ' из ' + checkboxes.length;
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('userName').value.trim();
+      const topic = document.getElementById('topicSelect').value;
+      const successBox = document.getElementById('formSuccessBox');
+      const successText = document.getElementById('formSuccessText');
+      successText.textContent = 'Спасибо, ' + name + '! Ваше сообщение по теме «' + topic + '» принято. Мы свяжемся с вами по указанным контактам.';
+      successBox.classList.remove('hidden');
+      document.getElementById('contactForm').reset();
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('[data-page]').forEach(function(el) {
+        el.addEventListener('click', function() {
+          switchPage(this.getAttribute('data-page'));
+        });
+      });
+
+      ['fixedCosts', 'unitPrice', 'variableCost'].forEach(function(id) {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', calculateBreakEven);
+      });
+      calculateBreakEven();
+
+      document.querySelectorAll('.roadmap-cb').forEach(function(cb) {
+        cb.addEventListener('change', updateRoadmapProgress);
+      });
+      updateRoadmapProgress();
+
+      const form = document.getElementById('contactForm');
+      if (form) form.addEventListener('submit', handleFormSubmit);
+
+      document.querySelectorAll('img[data-fallback]').forEach(function(img) {
+        const fallbackText = img.getAttribute('data-fallback');
+        img.addEventListener('error', function() { handleImageFallback(this, fallbackText); });
+        if (img.complete && img.naturalWidth === 0) {
+          handleImageFallback(img, fallbackText);
+        }
+      });
+
+      // Авто-подстройка высоты, если страница будет встроена через iframe
+      function syncEmbedHeight() {
+        const h = document.documentElement.scrollHeight || document.body.scrollHeight;
+        try {
+          if (window.frameElement) {
+            window.frameElement.style.height = h + 'px';
+            window.frameElement.scrolling = 'no';
+          }
+        } catch (e) {}
+      }
+      window.addEventListener('load', syncEmbedHeight);
+      window.addEventListener('resize', syncEmbedHeight);
+      new MutationObserver(syncEmbedHeight).observe(document.body, { childList: true, subtree: true, attributes: true });
+    });
+  </script>
+</body>
+</html>
